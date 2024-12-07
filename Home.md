@@ -26,7 +26,7 @@ The core library has no dependencies and includes it's own [Tween](Tween) animat
 * [x] Panel thumbnails
 * [ ] Material texture thumbnails
 * [ ] Material texture drag and drop
-* [x] Graphs
+* [x] Graph and meter components
 * [x] Start JSDoc documentation
 
 #### v1.4
