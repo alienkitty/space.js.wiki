@@ -24,6 +24,7 @@ The core library has no dependencies and includes it's own [Tween](Tween) animat
 * [x] Camera perspective toggling
 * [x] Panel snapping
 * [x] Panel thumbnails
+* [ ] Panel copy value
 * [ ] Material texture thumbnails
 * [ ] Material texture drag and drop
 * [x] Graph and meter components
@@ -31,6 +32,7 @@ The core library has no dependencies and includes it's own [Tween](Tween) animat
 
 #### v1.4
 
+* [ ] Panel undo/redo
 * [ ] Grid snapping
 * [ ] Move objects
 * [ ] GLTF drag and drop
