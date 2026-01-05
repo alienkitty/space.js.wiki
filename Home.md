@@ -24,14 +24,14 @@ The core library has no dependencies and includes it's own [Tween](Tween) animat
 * [x] Camera perspective toggling
 * [x] Panel snapping
 * [x] Panel thumbnails
-* [ ] Panel copy value
-* [ ] Material texture thumbnails
-* [ ] Material texture drag and drop
+* [x] Material texture thumbnails
+* [x] Material texture drag and drop
 * [x] Graph and meter components
 * [x] Start JSDoc documentation
 
 #### v1.4
 
+* [ ] Panel copy value
 * [ ] Panel undo/redo
 * [ ] Grid snapping
 * [ ] Move objects
